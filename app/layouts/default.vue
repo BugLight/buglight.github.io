@@ -26,8 +26,20 @@
         <slot />
       </v-container>
     </v-main>
-    <v-footer>
-      <span>&copy; Dani Zhukov {{ new Date().getFullYear() }}</span>
+<v-footer class="text-center d-flex flex-column ga-2 py-4">
+    <div class="d-flex ga-3">
+      <v-btn
+        v-for="contact in contacts"
+        :key="contact.icon"
+        :icon="contact.icon"
+        :href="contact.href"
+        density="comfortable"
+        variant="text"
+      ></v-btn>
+    </div>
+    <div>
+      &copy; Dani Zhukov {{ new Date().getFullYear() }}
+    </div>
     </v-footer>
   </v-app>
 </template>
@@ -40,14 +52,28 @@ export default {
       title: 'Buglight',
       links: [
         {
-          text: 'About',
+          text: 'Home',
           to: '/',
         },
         {
           text: 'Blog',
           to: '/blog',
         }
-      ]
+      ],
+      contacts: [
+        {
+          icon: 'mdi-github',
+          href: 'https://github.com/buglight',
+        },
+        {
+          icon: 'mdi-linkedin',
+          href: 'https://linkedin.com/in/dmzhukov',
+        },
+        {
+          icon: 'mdi-email',
+          href: 'mailto:dmzhukov@outlook.com',
+        },
+      ],
     }
   }
 }
