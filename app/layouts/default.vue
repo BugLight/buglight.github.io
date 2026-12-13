@@ -27,7 +27,7 @@
       </v-container>
     </v-main>
     <v-footer>
-      <span>&copy; Daniil Zhukov {{ new Date().getFullYear() }}</span>
+      <span>&copy; Dani Zhukov {{ new Date().getFullYear() }}</span>
     </v-footer>
   </v-app>
 </template>
