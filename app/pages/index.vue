@@ -41,12 +41,12 @@
             </a>.
           </p>
           <p>Thank you for developing with Vuetify and I look forward to bringing more exciting features in the future.</p>
-          <div class="text-xs-right">
-            <em><small>&mdash; John Leider</small></em>
+          <div class="text-right">
+            <em><small>- John Leider</small></em>
           </div>
           <hr class="my-3">
           <a
-            href="https://nuxtjs.org/"
+            href="https://nuxt.com/"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -54,7 +54,7 @@
           </a>
           <br>
           <a
-            href="https://github.com/nuxt/nuxt.js"
+            href="https://github.com/nuxt/nuxt"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -65,8 +65,7 @@
           <v-spacer />
           <v-btn
             color="primary"
-            nuxt
-            to="/inspire"
+            to="/blog"
           >
             Continue
           </v-btn>
@@ -75,9 +74,3 @@
     </v-col>
   </v-row>
 </template>
-
-<script>
-export default {
-  name: 'IndexPage'
-}
-</script>

@@ -2,22 +2,24 @@
   "name": "buglight.github.io",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
   "scripts": {
-    "dev": "nuxt",
+    "dev": "nuxt dev",
     "build": "nuxt build",
-    "start": "nuxt start",
-    "generate": "nuxt generate"
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
   },
   "dependencies": {
-    "core-js": "^3.33.0",
-    "nuxt": "^2.17.2",
-    "vue": "^2.7.15",
-    "vue-server-renderer": "^2.7.15",
-    "vue-template-compiler": "^2.7.15",
-    "vuetify": "^2.7.1",
-    "webpack": "^4.46.0"
+    "nuxt": "^4.0.0",
+    "vue": "^3.5.0",
+    "vuetify": "^3.0.0"
   },
   "devDependencies": {
-    "@nuxtjs/vuetify": "^1.12.3"
+    "sass": "^1.77.0",
+    "vite-plugin-vuetify": "^2.1.0"
+  },
+  "engines": {
+    "node": ">=20.19.0"
   }
 }

@@ -1,9 +1,8 @@
 <template>
-  <v-app dark>
+  <v-app>
     <v-app-bar
-      app
       flat
-      hide-on-scroll
+      scroll-behavior="hide"
     >
       <v-spacer />
       <h1 class="buglight-title">
@@ -11,9 +10,8 @@
       </h1>
       <v-spacer />
       <template v-slot:extension>
-        <v-tabs centered>
+        <v-tabs class="w-100" align-tabs="center">
           <v-tab
-            nuxt
             v-for="link in links"
             :key="link.text"
             :to="link.to"
@@ -25,10 +23,10 @@
     </v-app-bar>
     <v-main>
       <v-container>
-        <Nuxt />
+        <slot />
       </v-container>
     </v-main>
-    <v-footer app>
+    <v-footer>
       <span>&copy; Daniil Zhukov {{ new Date().getFullYear() }}</span>
     </v-footer>
   </v-app>
