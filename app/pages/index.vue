@@ -1,3 +1,12 @@
+<script setup lang="ts">
+const { data: latest } = await useAsyncData(() => {
+  return queryCollection('content')
+    .where('publish')
+    .order('date', 'DESC')
+    .first()
+})
+</script>
+
 <template>
   <v-row justify="center" align="center">
     <v-col cols="12">
@@ -44,6 +53,11 @@
           </p>
         </v-card-text>
       </v-card>
+    </v-col>
+  </v-row>
+  <v-row>
+    <v-col v-if="latest">
+      <BlogCard :post="latest"/>
     </v-col>
   </v-row>
 </template>

@@ -1,6 +1,7 @@
 import vuetify, { transformAssetUrls } from 'vite-plugin-vuetify'
 
 export default defineNuxtConfig({
+  modules: ['@nuxt/content'],
   app: {
     head: {
       titleTemplate: '%s - buglight.github.io',
