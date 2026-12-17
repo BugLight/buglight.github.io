@@ -1,7 +1,7 @@
 <script setup lang="ts">
 const { data: posts } = await useAsyncData(() => {
   return queryCollection('content')
-    .where('publish')
+    .where('publish', '=', true)
     .order('date', 'DESC')
     .all()
 })

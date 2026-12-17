@@ -31,7 +31,7 @@ export default defineNuxtConfig({
       markdown: {
         highlight: {
           theme: 'github-dark',
-          langs: ['nix'],
+          langs: ['nix', 'bash'],
         },
       },
     },
