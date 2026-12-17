@@ -15,14 +15,7 @@ useSeoMeta(post.value?.seo)
 </script>
 
 <template>
-  <v-row justify="center" align="center">
-    <v-col cols="12">
-      <v-card class="mx-auto px-auto">
-        <v-card-text>
-          <ContentRenderer :value="post.body"/>
-        </v-card-text>
-      </v-card>
-    </v-col>
-  </v-row>
+  <UCard class="mx-auto max-w-5xl">
+    <ContentRenderer class="mx-auto max-w-3xl" :value="post.body" />
+  </UCard>
 </template>
-

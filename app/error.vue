@@ -14,20 +14,16 @@ useHead({ title })
 </script>
 
 <template>
-  <v-app>
-    <v-main class="d-flex align-center justify-center">
-      <div class="text-center">
-        <h1>{{ title }}</h1>
-        <NuxtLink to="/" @click="clearError({ redirect: '/' })">
+  <UApp>
+    <main class="flex min-h-screen items-center justify-center p-4">
+      <UCard class="w-full max-w-md text-center">
+        <h1 class="text-xl font-semibold text-highlighted">
+          {{ title }}
+        </h1>
+        <UButton class="mt-6" @click="clearError({ redirect: '/' })">
           Home page
-        </NuxtLink>
-      </div>
-    </v-main>
-  </v-app>
+        </UButton>
+      </UCard>
+    </main>
+  </UApp>
 </template>
-
-<style scoped>
-h1 {
-  font-size: 20px;
-}
-</style>

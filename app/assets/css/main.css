@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+html {
+  color-scheme: dark;
+}
+
+.dark {
+  --ui-bg: #100b18;
+  --ui-bg-muted: #171021;
+  --ui-bg-elevated: #1d142a;
+  --ui-bg-accented: #291b39;
+  --ui-border: #2f2140;
+  --ui-border-muted: #39284d;
+  --ui-border-accented: #493361;
+}
+
+.buglight-title {
+  font-family: "Chakra Petch", sans-serif;
+  color: var(--ui-text-highlighted);
+  text-shadow: 0 0 1.5rem color-mix(in srgb, var(--ui-primary) 35%, transparent);
+  text-transform: uppercase;
+}

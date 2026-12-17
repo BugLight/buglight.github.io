@@ -3,13 +3,24 @@ defineProps(['post'])
 </script>
 
 <template>
-  <v-card
-    :title="post.title"
-    :subtitle="post.date"
-    :text="post.description"
-  >
-    <template v-slot:actions>
-      <v-btn text="Read more" :to="post.path"></v-btn>
+  <UCard class="h-full">
+    <template #header>
+      <h2 class="text-lg font-semibold text-highlighted">
+        {{ post.title }}
+      </h2>
+      <p class="mt-1 text-sm text-muted">
+        {{ post.date }}
+      </p>
     </template>
-  </v-card>
+
+    <p class="text-muted">
+      {{ post.description }}
+    </p>
+
+    <template #footer>
+      <UButton :to="post.path" variant="link" class="p-0">
+        Read more
+      </UButton>
+    </template>
+  </UCard>
 </template>

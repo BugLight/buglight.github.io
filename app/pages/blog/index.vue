@@ -8,12 +8,17 @@ const { data: posts } = await useAsyncData(() => {
 </script>
 
 <template>
-  <v-row density="compact">
-    <v-col v-for="post in posts" cols="12" xl="3" lg="4">
-      <BlogCard :post="post"/>
-    </v-col>
-    <v-col v-if="!posts" cols="12" class="text-center">
-      <h4>No posts yet :(</h4>
-    </v-col>
-  </v-row>
+  <div v-if="posts?.length" class="grid gap-4 lg:grid-cols-3 xl:grid-cols-4">
+    <BlogCard
+      v-for="post in posts"
+      :key="post.path"
+      :post="post"
+    />
+  </div>
+
+  <UCard v-else>
+    <p class="text-center text-muted">
+      No posts yet :(
+    </p>
+  </UCard>
 </template>
