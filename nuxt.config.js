@@ -2,6 +2,8 @@ export default defineNuxtConfig({
   modules: [
     '@nuxt/ui',
     '@nuxt/content',
+    '@nuxtjs/sitemap',
+    '@nuxtjs/robots',
   ],
   css: ['~/assets/css/main.css'],
   ui: {
@@ -35,5 +37,8 @@ export default defineNuxtConfig({
         },
       },
     },
+  },
+  site: {
+    url: 'https://buglight.me',
   },
 })
